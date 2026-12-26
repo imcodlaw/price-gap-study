@@ -1,0 +1,5 @@
+numpy
+polars
+matplotlib
+jupyter
+pytest
